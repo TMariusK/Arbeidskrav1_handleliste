@@ -20,9 +20,9 @@ export default function ShoppingList({ handleliste, setHandleliste }) {
   }
 
   return (
-    <div>
+    <ul>
       {handleliste.map(item => (
-        <div key={item.id} className="item">
+        <li key={item.id} className="item">
           <input
             type="checkbox"
             checked={item.checked}
@@ -41,8 +41,8 @@ export default function ShoppingList({ handleliste, setHandleliste }) {
               updateAmount(item.id, Number(e.target.value))
             }
           />
-        </div>
+        </li>
       ))}
-    </div>
+    </ul>
   )
 }

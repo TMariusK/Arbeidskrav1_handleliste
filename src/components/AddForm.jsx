@@ -2,7 +2,7 @@ import { useState } from "react"
 
 export default function AddForm({ setHandleliste }) {
   const [vare, setVare] = useState("")
-  const [antall, setAntall] = useState(1)
+  const [antall, setAntall] = useState("")
 
   const handleSubmit = e => {
     e.preventDefault()
